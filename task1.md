@@ -4,7 +4,7 @@
 
 **Project:** OrthoNow Consultation Landing Page
 
-**Prepared By:** Your Name
+**Prepared By:** Priyanshu Mishra
 
 **Technology Used:**
 - HTML5

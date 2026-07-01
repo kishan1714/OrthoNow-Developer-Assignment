@@ -2,7 +2,7 @@
 
 ## Candidate Information
 
-**Name:** Your Name
+**Name:** Priyanshu Mishra
 
 **Role:** Developer – Position 1
 
@@ -76,4 +76,4 @@ OrthoNow-Developer-Assignment
 
 # Author
 
-Your Name
+Priyanshu Mishra
